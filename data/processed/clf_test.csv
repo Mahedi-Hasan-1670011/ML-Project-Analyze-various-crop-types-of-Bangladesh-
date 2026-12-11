@@ -1,0 +1,837 @@
+log_Area,Avg Temp,Avg Humidity,Max Temp,Min Temp,Max Relative Humidity,Min Relative Humidity,Season,Crop Name,District,Target
+5.697093486505405,26.5,80.0,35,18.0,75,85,Kharif 2,Gourd,CoxsBazar,High yield
+5.147494476813453,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Manikganj,Low yield
+6.858565034791365,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Rangpur,High yield
+5.802118375377063,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Manikganj,High yield
+2.995732273553991,30.0,80.0,35,25.0,70,90,Kharif 2,Jamrul,Gazipur,High yield
+6.97354301952014,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Brahmanbaria,High yield
+4.727387818712341,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Cumilla,Low yield
+1.791759469228055,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,CoxsBazar,Low yield
+5.429345628954441,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Narail,High yield
+7.0825485693553,17.0,75.0,24,10.0,60,90,Kharif 2,Cabbage,Rajbari,High yield
+7.537962659768208,20.0,67.5,25,15.0,65,70,Rabi,Onion,Joypurhat,High yield
+5.231108616854587,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Magura,High yield
+7.142827401161621,26.5,80.0,35,18.0,75,85,Kharif 2,Gourd,Chattogram,High yield
+5.869296913133774,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Narail,Low yield
+4.634728988229636,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Shariatpur,High yield
+5.762051382780177,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Magura,Low yield
+4.127134385045092,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Dhaka,Low yield
+5.662960480135946,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Netrokona,Low yield
+5.517452896464707,25.0,80.0,32,18.0,75,85,Rabi,Danta,Chandpur,Low yield
+7.187657164114956,17.5,67.5,20,15.0,50,85,Kharif 2,Tobacco,Rangamati,Low yield
+7.749322464660356,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Gopalganj,Low yield
+4.1588830833596715,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Meherpur,Low yield
+6.981934677156389,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Jamalpur,Low yield
+5.634789603169249,17.0,75.0,24,10.0,60,90,Kharif 2,Cabbage,Jhallokati,High yield
+4.219507705176107,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,Munshiganj,High yield
+4.8283137373023015,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Feni,Low yield
+4.890349128221754,22.5,82.5,30,15.0,75,90,Kharif 2,Motor,Chattogram,Low yield
+8.166784289056151,20.0,67.5,25,15.0,65,70,Rabi,Onion,Panchagar,High yield
+6.661854740545311,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Satkhira,High yield
+6.55250788703459,20.0,60.0,25,15.0,50,70,Rabi,Boroi,Jhenaidah,High yield
+8.254008590564844,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Pirojpur,Low yield
+7.964503363551548,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Jamalpur,High yield
+6.311734809152915,22.5,60.0,30,15.0,50,70,Rabi,Chili,Magura,Low yield
+6.2166061010848646,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Barishal,High yield
+4.553876891600541,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Chattogram,Low yield
+5.762051382780177,20.0,67.5,25,15.0,65,70,Rabi,Onion,Narsingdi,High yield
+8.172164452111904,22.5,60.0,30,15.0,50,70,Rabi,Chili,Mymensingh,Low yield
+5.407171771460119,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Lalmonirhat,High yield
+6.499787040655854,11.5,77.5,15,8.0,65,90,Kharif 1,Mukhi Kachu,Dinajpur,High yield
+8.037220031133012,20.0,67.5,25,15.0,65,70,Rabi,Onion,Jashore,High yield
+6.376726947898627,22.5,75.0,27,18.0,65,85,Kharif 1,Chalkumra,Rangpur,High yield
+6.690842277418564,20.0,60.0,25,15.0,50,70,Rabi,Palmyra Palm,Satkhira,High yield
+10.848657243960659,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Meherpur,Low yield
+5.8805329864007,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Jashore,High yield
+8.203577736937952,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Jashore,High yield
+6.284134161070802,20.0,60.0,25,15.0,50,70,Rabi,Palmyra Palm,Barishal,Low yield
+3.295836866004329,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Naogaon,High yield
+6.0014148779611505,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Tangail,Low yield
+8.740656691541368,29.0,67.5,35,23.0,50,85,Kharif 1,Guava,Tangail,Low yield
+11.355183343630648,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Magura,High yield
+6.996681488176539,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Shariatpur,Low yield
+5.968707559985366,20.0,60.0,25,15.0,50,70,Rabi,Boroi,Moulvibazar,High yield
+6.274762021241939,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Lakshmipur,Low yield
+5.872117789475416,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Munshiganj,Low yield
+11.258123533843245,26.0,72.5,40,12.0,60,85,Rabi,Boro,Panchagar,Low yield
+12.177652594665098,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Cumilla,Low yield
+3.8501476017100584,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Thakurgaon,High yield
+5.918893854273146,20.0,60.0,25,15.0,50,70,Rabi,Boroi,Manikganj,Low yield
+8.896588071791218,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Sirajganj,Low yield
+6.593044534142437,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Jhenaidah,Low yield
+9.507551894644093,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Sirajganj,Low yield
+3.6635616461296463,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Gaibandha,High yield
+1.6094379124341003,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Kishoreganj,Low yield
+3.1780538303479458,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Gaibandha,Low yield
+6.70808408385307,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Cumilla,High yield
+7.508787170634276,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Cumilla,High yield
+5.849324779946859,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Narsingdi,High yield
+7.821242083523558,17.0,75.0,24,10.0,60,90,Kharif 2,Cabbage,Dinajpur,High yield
+4.1588830833596715,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Kushtia,High yield
+4.564348191467836,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Lakshmipur,High yield
+4.564348191467836,25.0,80.0,32,18.0,75,85,Rabi,Danta,Barguna,Low yield
+11.353108763516344,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Narail,Low yield
+6.759255270663693,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Satkhira,High yield
+6.320768294250582,11.5,77.5,15,8.0,65,90,Kharif 1,Mukhi Kachu,Kurigram,High yield
+2.1972245773362196,28.0,35.0,30,26.0,20,50,Kharif 2,Arhar,Sherpur,Low yield
+6.061456918928017,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Narayanganj,Low yield
+11.041865277763653,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Rajshahi,Low yield
+4.477336814478207,17.5,67.5,20,15.0,50,85,Kharif 2,Tobacco,Natore,Low yield
+5.111987788356544,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Jashore,High yield
+2.3978952727983707,21.0,62.5,25,17.0,40,85,Rabi,Cheena,Lalmonirhat,Low yield
+4.74493212836325,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Rangpur,High yield
+2.3978952727983707,22.5,82.5,30,15.0,75,90,Kharif 2,Motor,Tangail,Low yield
+6.411818267709897,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Dhaka,High yield
+6.269096283706261,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Bagerhat,Low yield
+6.536691597591305,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Satkhira,Low yield
+11.681122742093665,26.0,72.5,40,12.0,60,85,Rabi,Boro,Manikganj,Low yield
+6.608000625296087,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Jhallokati,High yield
+5.236441962829949,25.0,80.0,32,18.0,75,85,Rabi,Danta,Nilphamari,High yield
+3.6375861597263857,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Rangamati,Low yield
+4.2626798770413155,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Moulvibazar,Low yield
+5.955837369464831,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Dhaka,Low yield
+8.086717920303906,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Satkhira,Low yield
+2.0794415416798357,27.5,85.0,35,20.0,80,90,Kharif 1,Malta,Shariatpur,High yield
+6.602587892189336,11.5,77.5,15,8.0,65,90,Kharif 1,Mukhi Kachu,Jhenaidah,High yield
+5.662960480135946,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Gopalganj,Low yield
+10.152181884694343,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Bandarban,Low yield
+5.181783550292085,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Narsingdi,High yield
+4.663439094112067,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Thakurgaon,High yield
+6.610696044717759,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Jhallokati,High yield
+7.4489161025442,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Mymensingh,High yield
+7.522400231387125,22.5,60.0,30,15.0,50,70,Rabi,Chili,Jhenaidah,Low yield
+3.6375861597263857,14.5,82.5,24,5.0,70,95,Kharif 2,Shalgom,Panchagar,Low yield
+7.950149887652018,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Tangail,High yield
+7.924072324923417,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Naogaon,High yield
+5.003946305945459,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Chapai Nawabganj,High yield
+10.280141578790174,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Jhenaidah,Low yield
+9.491903763419787,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Mymensingh,High yield
+8.961109485898655,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Noakhali,Low yield
+9.086929027060949,20.0,67.5,25,15.0,65,70,Rabi,Onion,Madaripur,High yield
+5.831882477283517,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Joypurhat,High yield
+3.8918202981106265,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Kurigram,High yield
+7.078341579557671,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Jhenaidah,High yield
+6.594413459749778,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Noakhali,High yield
+5.720311776607412,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Joypurhat,High yield
+5.303304908059076,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Chattogram,High yield
+4.31748811353631,27.5,72.5,35,20.0,60,85,Kharif 2,Patal,Kishoreganj,Low yield
+5.60947179518496,22.5,75.0,27,18.0,65,85,Kharif 1,Chalkumra,Noakhali,Low yield
+10.291670853409766,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Rajbari,Low yield
+7.288244401020124,29.0,67.5,35,23.0,50,85,Kharif 1,Guava,Barguna,Low yield
+6.395261598115449,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Kishoreganj,High yield
+4.61512051684126,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Dinajpur,Low yield
+4.219507705176107,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Joypurhat,High yield
+5.755742213586912,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Gaibandha,Low yield
+4.762173934797756,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Meherpur,High yield
+7.977968093128549,22.5,60.0,30,15.0,50,70,Rabi,Chili,Dinajpur,High yield
+8.39049553837028,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Netrokona,High yield
+0.6931471805599453,27.5,85.0,35,20.0,80,90,Kharif 1,Malta,Sylhet,High yield
+10.892247772124053,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Natore,Low yield
+5.8888779583328805,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Pabna,High yield
+2.4849066497880004,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Kishoreganj,Low yield
+4.762173934797756,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Noakhali,Low yield
+5.187385805840755,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Sunamganj,High yield
+5.14166355650266,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Bogura,High yield
+6.587550014824796,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Rangpur,High yield
+3.6888794541139363,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Narsingdi,High yield
+7.950149887652018,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Shariatpur,High yield
+4.499809670330265,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Sunamganj,High yield
+4.330733340286331,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Lalmonirhat,High yield
+5.638354669333745,29.0,67.5,35,23.0,50,85,Kharif 1,Guava,Magura,High yield
+5.872117789475416,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Gazipur,Low yield
+2.70805020110221,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Feni,Low yield
+5.493061443340548,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Netrokona,High yield
+11.123948674366867,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Kushtia,Low yield
+3.6109179126442243,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Madaripur,High yield
+6.26530121273771,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Gazipur,Low yield
+5.0106352940962555,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Khulna,High yield
+6.280395838960195,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Cumilla,High yield
+4.532599493153256,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Netrokona,Low yield
+4.394449154672439,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Barguna,Low yield
+5.375278407684165,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Khagrachari,Low yield
+5.717027701406222,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Sylhet,High yield
+5.583496308781699,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Lalmonirhat,High yield
+4.68213122712422,21.0,62.5,25,17.0,40,85,Rabi,Cheena,Bogura,Low yield
+8.707978826622321,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Meherpur,Low yield
+7.0967213784947605,22.5,75.0,30,15.0,65,85,Kharif 2,Rape & Mustard,Feni,Low yield
+5.081404364984463,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Jhallokati,Low yield
+5.123963979403259,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Chandpur,Low yield
+4.060443010546419,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Narayanganj,High yield
+6.366470447731438,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Rajshahi,Low yield
+2.9444389791664403,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Meherpur,High yield
+0.6931471805599453,27.5,35.0,35,20.0,25,45,Kharif 2,Gram,Moulvibazar,Low yield
+5.043425116919247,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Mymensingh,Low yield
+2.5649493574615367,21.5,82.5,38,5.0,70,95,Kharif 1,Dalim,Thakurgaon,High yield
+3.6635616461296463,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Dinajpur,Low yield
+5.3706380281276624,25.0,80.0,32,18.0,75,85,Rabi,Danta,Joypurhat,High yield
+4.219507705176107,25.0,72.5,30,20.0,60,85,Kharif 2,Barbati,Madaripur,High yield
+3.8501476017100584,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Kishoreganj,High yield
+7.62608275807238,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Mymensingh,Low yield
+5.0238805208462765,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Khulna,High yield
+5.111987788356544,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Lakshmipur,High yield
+6.97354301952014,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Chattogram,High yield
+4.897839799950911,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Khulna,Low yield
+8.108021221376747,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Dinajpur,High yield
+6.455198563340122,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Rangamati,High yield
+6.504288173536645,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Cumilla,Low yield
+10.269518591398885,22.5,75.0,30,15.0,65,85,Kharif 2,Rape & Mustard,Dinajpur,Low yield
+4.762173934797756,30.0,75.0,35,25.0,60,90,Kharif 2,Green Palmyra,Chattogram,High yield
+4.465908118654584,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Moulvibazar,High yield
+6.39024066706535,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Nilphamari,High yield
+5.730099782973575,17.0,75.0,24,10.0,60,90,Kharif 2,Cabbage,Bhola,High yield
+6.84587987526405,26.5,80.0,35,18.0,75,85,Kharif 2,Gourd,Faridpur,High yield
+6.4457198193855785,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Brahmanbaria,Low yield
+6.821107472256465,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Kurigram,High yield
+6.317164686747284,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Chandpur,Low yield
+4.718498871295094,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Feni,Low yield
+9.75597313724758,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Habiganj,Low yield
+4.770684624465665,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Meherpur,High yield
+6.016157159698354,25.0,80.0,32,18.0,75,85,Rabi,Danta,Panchagar,Low yield
+5.438079308923196,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,CoxsBazar,Low yield
+6.62273632394984,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Chuadanga,High yield
+7.362645270417825,22.5,60.0,30,15.0,50,70,Rabi,Chili,Rajshahi,High yield
+5.455321115357702,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Madaripur,Low yield
+8.294299608857235,22.5,60.0,30,15.0,50,70,Rabi,Chili,Lakshmipur,Low yield
+4.0943445622221,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Joypurhat,Low yield
+5.375278407684165,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Rangpur,Low yield
+4.418840607796598,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Barguna,Low yield
+4.9344739331306915,30.0,80.0,35,25.0,70,90,Kharif 2,Jamrul,Bhola,Low yield
+4.990432586778736,20.5,60.0,27,14.0,50,70,Rabi,Maize 2,Satkhira,High yield
+4.110873864173311,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Feni,High yield
+4.465908118654584,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Noakhali,Low yield
+8.522379718103538,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Jashore,Low yield
+7.493873886783559,20.0,67.5,25,15.0,65,70,Rabi,Onion,Chandpur,High yield
+6.398594934535208,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Mymensingh,High yield
+5.384495062789089,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Bandarban,High yield
+8.520388082312756,22.5,60.0,30,15.0,50,70,Rabi,Chili,Chattogram,Low yield
+6.045005314036012,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,CoxsBazar,Low yield
+10.26339725898479,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Dinajpur,Low yield
+5.993961427306569,20.0,60.0,25,15.0,50,70,Rabi,Boroi,Sunamganj,High yield
+5.459585514144159,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Gaibandha,Low yield
+6.899723107284872,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Mymensingh,High yield
+2.8903717578961645,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Joypurhat,High yield
+4.394449154672439,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,CoxsBazar,High yield
+6.436150368369428,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Lalmonirhat,Low yield
+7.791522819150732,27.0,72.5,34,20.0,60,85,Kharif 1,Maize 1,Naogaon,Low yield
+6.222576268071369,20.0,60.0,25,15.0,50,70,Rabi,Boroi,Barguna,Low yield
+9.482121694896287,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Tangail,Low yield
+3.7612001156935624,27.5,35.0,35,20.0,25,45,Kharif 2,Gram,Barguna,Low yield
+3.367295829986474,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Feni,Low yield
+7.3938782901077555,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Jhallokati,Low yield
+6.802394763324311,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Lalmonirhat,High yield
+6.75110146893676,22.5,60.0,30,15.0,50,70,Rabi,Chili,Thakurgaon,Low yield
+4.890349128221754,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Munshiganj,Low yield
+6.304448802421981,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Khagrachari,Low yield
+2.8903717578961645,26.5,75.0,35,18.0,70,80,Kharif 2,Pineapple,Khulna,High yield
+5.043425116919247,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Dinajpur,High yield
+6.437751649736401,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Chuadanga,Low yield
+5.726847747587197,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Pabna,Low yield
+5.942799375126701,25.5,87.5,27,24.0,85,90,Rabi,Karala,Kushtia,Low yield
+1.6094379124341003,30.0,80.0,35,25.0,70,90,Kharif 2,Jamrul,Netrokona,Low yield
+7.238496840894365,22.5,60.0,30,15.0,50,70,Rabi,Chili,Jhallokati,Low yield
+9.876013575535373,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Manikganj,Low yield
+5.236441962829949,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Thakurgaon,Low yield
+4.962844630259907,18.0,66.5,21,15.0,47,86,Kharif 2,Carrot,Jashore,High yield
+4.1588830833596715,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Natore,Low yield
+6.154858094016418,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Moulvibazar,High yield
+5.83773044716594,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Thakurgaon,Low yield
+4.875197323201151,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Lalmonirhat,High yield
+4.430816798843313,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Manikganj,Low yield
+4.941642422609304,25.5,87.5,27,24.0,85,90,Rabi,Karala,Lakshmipur,Low yield
+11.268775311873341,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Madaripur,High yield
+7.161622002939187,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Tangail,High yield
+10.705377024100308,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Panchagar,Low yield
+5.5254529391317835,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Satkhira,High yield
+4.02535169073515,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Sylhet,High yield
+5.8971538676367405,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Kurigram,Low yield
+5.8522024797744745,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Chapai Nawabganj,Low yield
+7.111512116496157,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Thakurgaon,Low yield
+6.073044534100405,17.0,75.0,24,10.0,60,90,Kharif 2,Cabbage,Kishoreganj,High yield
+6.529418838262226,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Chandpur,High yield
+5.54907608489522,25.0,80.0,32,18.0,75,85,Rabi,Danta,Moulvibazar,Low yield
+6.139884552226255,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Panchagar,High yield
+5.953243334287785,22.5,75.0,27,18.0,65,85,Kharif 1,Chalkumra,Rajbari,High yield
+4.897839799950911,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Dhaka,High yield
+4.2626798770413155,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Kurigram,High yield
+10.085434038999999,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Rangamati,Low yield
+6.371611847231857,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,Gaibandha,High yield
+5.926926025970411,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Khagrachari,High yield
+2.772588722239781,30.0,80.0,35,25.0,70,90,Kharif 2,Jamrul,Pabna,High yield
+7.309212365692763,20.0,67.5,25,15.0,65,70,Rabi,Onion,Narail,High yield
+7.749322464660356,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Sylhet,High yield
+6.091309882077698,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Rangpur,Low yield
+4.04305126783455,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Narayanganj,Low yield
+7.232010331664759,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Naogaon,High yield
+6.2422232654551655,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Bhola,High yield
+5.117993812416755,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Jhallokati,Low yield
+6.930494765951626,27.5,85.0,35,20.0,80,90,Kharif 1,Malta,Bandarban,Low yield
+7.194436851100335,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Dinajpur,High yield
+5.198497031265826,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Kurigram,High yield
+6.894670039433482,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Rangamati,High yield
+7.779048644925556,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Sylhet,High yield
+6.408528791059498,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Sirajganj,High yield
+2.639057329615259,27.5,72.5,35,20.0,60,85,Kharif 2,Patal,Feni,Low yield
+4.927253685157205,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Narsingdi,Low yield
+2.772588722239781,21.0,62.5,25,17.0,40,85,Rabi,Cheena,Rangpur,Low yield
+10.991241097869361,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Pabna,Low yield
+6.504288173536645,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Jamalpur,High yield
+4.060443010546419,21.0,62.5,25,17.0,40,85,Rabi,Cheena,Chapai Nawabganj,Low yield
+1.6094379124341003,30.0,80.0,35,25.0,70,90,Kharif 2,Jamrul,Lalmonirhat,Low yield
+6.501289670540389,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Bandarban,High yield
+4.836281906951478,25.5,87.5,27,24.0,85,90,Rabi,Karala,Barguna,Low yield
+4.852030263919617,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Narail,High yield
+5.170483995038151,25.0,80.0,32,18.0,75,85,Rabi,Danta,Lalmonirhat,Low yield
+6.606650186198215,26.5,75.0,35,18.0,70,80,Kharif 2,Pineapple,Mymensingh,High yield
+7.335633981927201,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,Manikganj,High yield
+6.464588303689961,25.0,80.0,32,18.0,75,85,Rabi,Danta,Cumilla,High yield
+6.502790045915623,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Faridpur,High yield
+3.4657359027997265,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Dhaka,High yield
+8.351374706721296,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Rangpur,Low yield
+5.993961427306569,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Jhenaidah,High yield
+2.772588722239781,20.0,60.0,25,15.0,50,70,Rabi,Palmyra Palm,Sherpur,High yield
+6.416732282512326,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Bagerhat,Low yield
+3.4011973816621555,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Narail,High yield
+6.2422232654551655,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Rajbari,High yield
+4.867534450455582,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Magura,Low yield
+10.181232919041921,22.5,75.0,30,15.0,65,85,Kharif 2,Rape & Mustard,Dhaka,Low yield
+3.044522437723423,28.0,35.0,30,26.0,20,50,Kharif 2,Arhar,Joypurhat,Low yield
+5.455321115357702,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Satkhira,Low yield
+5.926926025970411,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Rangamati,Low yield
+7.393263094763838,22.5,75.0,30,15.0,65,85,Kharif 2,Rape & Mustard,Sylhet,Low yield
+6.416732282512326,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Dhaka,Low yield
+3.970291913552122,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Pirojpur,High yield
+5.978885764901122,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Bandarban,Low yield
+5.497168225293202,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Khulna,Low yield
+6.876264611890766,26.5,80.0,35,18.0,75,85,Kharif 2,Gourd,Noakhali,High yield
+5.918893854273146,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Panchagar,High yield
+4.532599493153256,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Panchagar,Low yield
+5.44673737166631,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Chapai Nawabganj,Low yield
+5.545177444479562,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Gaibandha,Low yield
+5.081404364984463,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Gaibandha,Low yield
+6.536691597591305,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Khagrachari,Low yield
+4.820281565605037,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Pirojpur,Low yield
+5.638354669333745,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Narsingdi,Low yield
+5.081404364984463,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Meherpur,Low yield
+12.97579653412048,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Patuakhali,Low yield
+6.675823221634848,25.5,87.5,27,24.0,85,90,Rabi,Karala,Bogura,High yield
+9.30091207016057,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Magura,Low yield
+9.764512800245539,17.5,67.5,20,15.0,50,85,Kharif 2,Tobacco,Lalmonirhat,Low yield
+1.6094379124341003,27.5,85.0,35,20.0,80,90,Kharif 1,Malta,Kishoreganj,High yield
+6.07073772800249,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Feni,High yield
+6.740519359606223,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Jamalpur,Low yield
+9.571923252267498,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Bagerhat,Low yield
+4.997212273764115,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Joypurhat,Low yield
+6.839476438228843,17.0,75.0,24,10.0,60,90,Kharif 2,Cabbage,Gazipur,High yield
+5.493061443340548,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Netrokona,Low yield
+6.018593214496234,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Madaripur,High yield
+6.620073206530356,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Pabna,High yield
+1.6094379124341003,14.5,82.5,24,5.0,70,95,Kharif 2,Shalgom,Sylhet,Low yield
+12.41374919711698,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Panchagar,Low yield
+6.803505257608338,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Pirojpur,Low yield
+6.7650389767805414,27.5,72.5,35,20.0,60,85,Kharif 2,Patal,Dinajpur,Low yield
+4.343805421853684,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Pirojpur,Low yield
+2.8903717578961645,27.5,85.0,35,20.0,80,90,Rabi,Groundnut,Jashore,Low yield
+6.115892125483034,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Tangail,High yield
+7.43543801981455,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,Noakhali,High yield
+4.04305126783455,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Jhallokati,Low yield
+8.669399124305569,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Gaibandha,High yield
+1.791759469228055,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Natore,High yield
+0.6931471805599453,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Noakhali,High yield
+5.4638318050256105,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Joypurhat,High yield
+6.771935555839602,25.5,87.5,27,24.0,85,90,Rabi,Karala,Rajshahi,High yield
+12.22835259388789,26.0,72.5,40,12.0,60,85,Rabi,Boro,Nilphamari,Low yield
+8.482187582217422,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Rajbari,Low yield
+6.013715156042802,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Chapai Nawabganj,High yield
+3.8066624897703196,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Chandpur,High yield
+2.1972245773362196,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Kushtia,High yield
+5.389071729816501,25.0,72.5,30,20.0,60,85,Kharif 2,Barbati,Kurigram,Low yield
+8.037866234709618,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Dinajpur,High yield
+5.19295685089021,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Dhaka,Low yield
+7.890208213109961,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Madaripur,Low yield
+3.828641396489095,30.0,75.0,35,25.0,60,90,Kharif 2,Green Palmyra,Jamalpur,High yield
+9.51355124604559,27.0,72.5,34,20.0,60,85,Kharif 1,Maize 1,Dinajpur,High yield
+4.584967478670572,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Munshiganj,High yield
+5.0106352940962555,30.0,75.0,35,25.0,60,90,Kharif 2,Green Palmyra,Habiganj,Low yield
+5.093750200806762,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Sherpur,High yield
+12.325862554956478,26.0,72.5,40,12.0,60,85,Rabi,Boro,Sherpur,Low yield
+3.5263605246161616,18.0,66.5,21,15.0,47,86,Kharif 2,Carrot,Meherpur,High yield
+4.574710978503383,27.5,85.0,35,20.0,80,90,Kharif 1,Malta,Lalmonirhat,Low yield
+10.945547126244623,26.0,72.5,40,12.0,60,85,Rabi,Boro,Munshiganj,Low yield
+11.570429930038655,20.0,67.5,25,15.0,65,70,Rabi,Onion,Pabna,High yield
+4.499809670330265,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Bagerhat,High yield
+10.620741808439307,22.5,75.0,30,15.0,65,85,Kharif 2,Rape & Mustard,Rajshahi,Low yield
+6.646390514847729,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Lakshmipur,Low yield
+5.241747015059643,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Naogaon,High yield
+5.351858133476067,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Noakhali,High yield
+3.2188758248682006,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Meherpur,High yield
+4.248495242049359,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Patuakhali,Low yield
+8.78813593986372,20.0,67.5,25,15.0,65,70,Rabi,Onion,Shariatpur,High yield
+5.908082938168931,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Meherpur,High yield
+7.637716432664798,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Kishoreganj,High yield
+4.605170185988092,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Khagrachari,Low yield
+4.465908118654584,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Jamalpur,High yield
+4.983606621708336,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Gaibandha,Low yield
+4.74493212836325,20.0,67.5,25,15.0,65,70,Rabi,Onion,Rangamati,Low yield
+7.313220387090301,25.0,80.0,35,15.0,75,85,Rabi,Banana,Gazipur,High yield
+3.912023005428146,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Rangamati,Low yield
+5.991464547107982,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Chuadanga,Low yield
+1.791759469228055,27.5,72.5,35,20.0,60,85,Kharif 2,Patal,CoxsBazar,Low yield
+4.812184355372417,22.5,75.0,27,18.0,65,85,Kharif 1,Chalkumra,Meherpur,High yield
+5.918893854273146,22.5,75.0,30,15.0,65,85,Kharif 2,Rape & Mustard,Khagrachari,Low yield
+3.044522437723423,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Habiganj,Low yield
+8.279950715722526,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Gazipur,Low yield
+5.976350909297934,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Dhaka,High yield
+3.7612001156935624,20.0,60.0,25,15.0,50,70,Rabi,Palmyra Palm,Jamalpur,Low yield
+6.556778356158042,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Kurigram,High yield
+6.338594078203183,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Bagerhat,High yield
+5.700443573390686,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Satkhira,High yield
+11.120119885808819,20.0,67.5,25,15.0,65,70,Rabi,Onion,Rajbari,High yield
+12.107947006036204,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,CoxsBazar,Low yield
+6.338594078203183,26.5,80.0,35,18.0,75,85,Kharif 2,Gourd,Rangpur,High yield
+1.6094379124341003,27.5,35.0,35,20.0,25,45,Kharif 2,Gram,Manikganj,Low yield
+11.95518526890687,26.0,72.5,40,12.0,60,85,Rabi,Boro,Chattogram,Low yield
+5.707110264748875,20.0,60.0,25,15.0,50,70,Rabi,Boroi,Noakhali,High yield
+6.139884552226255,14.5,82.5,24,5.0,70,95,Kharif 2,Shalgom,Khulna,Low yield
+5.170483995038151,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Lakshmipur,Low yield
+9.66459564425378,22.5,60.0,30,15.0,50,70,Rabi,Chili,Bogura,High yield
+6.934397209928558,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Rajshahi,Low yield
+7.448333860897476,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Panchagar,High yield
+7.725330037917135,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Narail,Low yield
+4.770684624465665,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Patuakhali,Low yield
+3.044522437723423,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Kushtia,High yield
+6.210600077024653,26.5,80.0,35,18.0,75,85,Kharif 2,Gourd,Khulna,High yield
+6.78332520060396,27.5,72.5,35,20.0,60,85,Kharif 2,Patal,Chuadanga,High yield
+5.1298987149230735,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Lalmonirhat,High yield
+2.995732273553991,21.0,62.5,25,17.0,40,85,Rabi,Cheena,Khagrachari,Low yield
+4.5217885770490405,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Gopalganj,High yield
+4.110873864173311,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Sunamganj,High yield
+12.682887401300844,26.0,72.5,40,12.0,60,85,Rabi,Boro,Jamalpur,Low yield
+4.709530201312334,29.0,67.5,35,23.0,50,85,Kharif 1,Guava,Madaripur,High yield
+4.127134385045092,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Narayanganj,Low yield
+6.455198563340122,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Dinajpur,Low yield
+4.7535901911063645,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Sherpur,High yield
+5.568344503761097,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Chandpur,Low yield
+1.791759469228055,28.0,35.0,30,26.0,20,50,Kharif 2,Arhar,Faridpur,Low yield
+6.385194398997726,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Khulna,Low yield
+8.78216942633238,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Panchagar,High yield
+7.765993079407675,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Sirajganj,High yield
+2.9444389791664403,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Joypurhat,Low yield
+6.206575926724928,27.5,85.0,35,20.0,80,90,Rabi,Groundnut,Kushtia,Low yield
+3.1780538303479458,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Pabna,Low yield
+4.51085950651685,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Khulna,High yield
+5.886104031450156,25.0,80.0,32,18.0,75,85,Rabi,Danta,Gazipur,Low yield
+4.61512051684126,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Feni,High yield
+5.147494476813453,11.5,77.5,15,8.0,65,90,Kharif 1,Mukhi Kachu,Gazipur,High yield
+5.5093883366279774,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Satkhira,High yield
+6.878326468291325,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Chandpur,High yield
+8.086717920303906,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,Pirojpur,High yield
+9.492658081928813,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Jhenaidah,Low yield
+6.335054251498059,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Barishal,Low yield
+4.07753744390572,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Gazipur,High yield
+6.77078942390898,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Jashore,Low yield
+4.442651256490317,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Gaibandha,Low yield
+5.634789603169249,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Lalmonirhat,High yield
+10.086475553873242,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Natore,Low yield
+2.9444389791664403,21.5,82.5,38,5.0,70,95,Kharif 1,Dalim,Mymensingh,Low yield
+5.8111409929767,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Joypurhat,Low yield
+3.58351893845611,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Jhallokati,Low yield
+5.883322388488279,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Gazipur,Low yield
+6.028278520230698,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Munshiganj,Low yield
+5.54907608489522,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Moulvibazar,Low yield
+5.351858133476067,27.5,35.0,35,20.0,25,45,Kharif 2,Gram,Faridpur,Low yield
+11.119897691565697,17.5,77.5,25,10.0,60,95,Rabi,Lemon,CoxsBazar,Low yield
+5.135798437050262,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Gopalganj,Low yield
+9.363318936573263,20.0,67.5,25,15.0,65,70,Rabi,Onion,Natore,High yield
+7.1808311990445555,27.5,85.0,35,20.0,80,90,Rabi,Groundnut,Gaibandha,Low yield
+6.8501261661455,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,Narail,High yield
+7.527793987721444,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,Rangamati,Low yield
+3.4657359027997265,30.0,75.0,35,25.0,60,90,Kharif 2,Green Palmyra,Bhola,High yield
+3.044522437723423,26.5,75.0,35,18.0,70,80,Kharif 2,Pineapple,Feni,High yield
+6.049733455231958,22.5,75.0,30,15.0,65,85,Kharif 2,Rape & Mustard,Rangamati,Low yield
+3.784189633918261,22.5,82.5,30,15.0,75,90,Kharif 2,Motor,Cumilla,Low yield
+3.1354942159291497,18.0,66.5,21,15.0,47,86,Kharif 2,Carrot,Khulna,Low yield
+0.6931471805599453,20.0,60.0,25,15.0,50,70,Rabi,Palmyra Palm,Nilphamari,High yield
+5.231108616854587,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Moulvibazar,High yield
+6.311734809152915,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Habiganj,Low yield
+6.142037405587356,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Chattogram,High yield
+3.7376696182833684,14.5,82.5,24,5.0,70,95,Kharif 2,Shalgom,Dhaka,Low yield
+6.037870919922137,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Narail,High yield
+8.670429167315095,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Sirajganj,Low yield
+9.761751162220882,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Rajbari,Low yield
+9.431562077727694,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Nilphamari,Low yield
+5.327876168789581,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Brahmanbaria,High yield
+6.894670039433482,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Thakurgaon,High yield
+5.680172609017068,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Shariatpur,High yield
+4.465908118654584,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Chapai Nawabganj,High yield
+7.906915488678587,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Gazipur,Low yield
+5.247024072160486,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Jamalpur,High yield
+4.663439094112067,30.0,80.0,35,25.0,70,90,Kharif 2,Jamrul,Rangamati,High yield
+2.70805020110221,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Panchagar,Low yield
+5.634789603169249,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Jhallokati,High yield
+4.564348191467836,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Lalmonirhat,Low yield
+8.189799618728228,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Bagerhat,High yield
+12.410909649861741,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Habiganj,Low yield
+9.94908214009452,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Kurigram,Low yield
+4.948759890378168,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Lakshmipur,High yield
+8.956093075610639,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Dhaka,High yield
+7.895436006942965,20.0,67.5,25,15.0,65,70,Rabi,Onion,Gaibandha,Low yield
+6.444131256700441,30.0,80.0,35,25.0,70,90,Kharif 2,Jamrul,CoxsBazar,Low yield
+5.998936561946683,25.0,80.0,35,15.0,75,85,Rabi,Banana,Panchagar,High yield
+5.54907608489522,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Chattogram,Low yield
+5.652489180268651,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Manikganj,Low yield
+7.40184157874383,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Jashore,Low yield
+7.027314514039777,11.5,77.5,15,8.0,65,90,Kharif 1,Mukhi Kachu,Chattogram,High yield
+5.459585514144159,27.5,35.0,35,20.0,25,45,Kharif 2,Gram,Jashore,Low yield
+6.182084906716632,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Faridpur,Low yield
+5.638354669333745,29.0,67.5,35,23.0,50,85,Kharif 1,Guava,Shariatpur,High yield
+5.602118820879701,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Sirajganj,High yield
+7.0967213784947605,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Jamalpur,Low yield
+5.749392985908253,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Natore,High yield
+5.2574953720277815,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Lalmonirhat,Low yield
+8.800415333145924,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Narsingdi,High yield
+6.39024066706535,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Netrokona,High yield
+6.946013991099227,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Joypurhat,Low yield
+5.056245805348308,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Narayanganj,Low yield
+5.241747015059643,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Narsingdi,High yield
+4.204692619390966,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Pirojpur,Low yield
+4.624972813284271,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Bogura,Low yield
+3.7612001156935624,27.5,72.5,35,20.0,60,85,Kharif 2,Patal,Shariatpur,Low yield
+8.801168401936692,17.5,67.5,20,15.0,50,85,Kharif 2,Tobacco,Bandarban,Low yield
+10.935336625044556,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Naogaon,Low yield
+9.538780436900131,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Narail,Low yield
+5.707110264748875,20.0,60.0,25,15.0,50,70,Rabi,Boroi,Gazipur,Low yield
+6.317164686747284,27.5,85.0,35,20.0,80,90,Rabi,Groundnut,Bogura,Low yield
+5.43372200355424,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Magura,High yield
+7.444833273892193,20.5,60.0,27,14.0,50,70,Rabi,Maize 2,Pabna,High yield
+11.29788648273253,26.0,72.5,40,12.0,60,85,Rabi,Boro,Madaripur,Low yield
+7.483806687665835,27.0,72.5,34,20.0,60,85,Kharif 1,Maize 1,Chandpur,Low yield
+5.438079308923196,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Natore,High yield
+6.638567789166521,22.5,60.0,30,15.0,50,70,Rabi,Chili,Natore,High yield
+6.39024066706535,30.0,75.0,35,25.0,60,90,Kharif 2,Green Palmyra,Naogaon,High yield
+3.8712010109078907,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Natore,High yield
+3.295836866004329,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Chattogram,High yield
+7.0909098220799835,20.0,60.0,25,15.0,50,70,Rabi,Boroi,Shariatpur,Low yield
+3.9512437185814275,21.0,62.5,25,17.0,40,85,Rabi,Cheena,Munshiganj,Low yield
+6.71295620067707,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,CoxsBazar,High yield
+8.679141958402255,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Cumilla,High yield
+5.973809611869261,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Satkhira,Low yield
+4.59511985013459,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Sunamganj,High yield
+7.268920128193722,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Dhaka,Low yield
+5.41610040220442,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Sylhet,Low yield
+5.351858133476067,11.5,77.5,15,8.0,65,90,Kharif 1,Mukhi Kachu,Lalmonirhat,High yield
+4.762173934797756,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Barguna,Low yield
+6.807934943699926,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Chuadanga,Low yield
+9.310366686043308,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Dinajpur,High yield
+7.4999765409521215,17.0,75.0,24,10.0,60,90,Kharif 2,Cabbage,Meherpur,High yield
+3.1780538303479458,30.0,80.0,35,25.0,70,90,Kharif 2,Jamrul,Madaripur,High yield
+2.772588722239781,20.5,60.0,27,14.0,50,70,Rabi,Maize 2,Sunamganj,Low yield
+4.07753744390572,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Rajbari,High yield
+4.68213122712422,26.5,75.0,35,18.0,70,80,Kharif 2,Pineapple,Jashore,High yield
+5.976350909297934,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,Gazipur,High yield
+2.70805020110221,21.5,82.5,38,5.0,70,95,Kharif 1,Dalim,Meherpur,Low yield
+1.6094379124341003,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Munshiganj,Low yield
+6.950814768442584,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Kurigram,High yield
+2.70805020110221,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Jamalpur,Low yield
+6.923628628138427,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Madaripur,High yield
+7.313886831633462,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Pabna,Low yield
+5.966146739123692,22.5,75.0,27,18.0,65,85,Kharif 1,Chalkumra,Gopalganj,High yield
+6.530877627725885,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Manikganj,High yield
+9.374073563958785,22.5,75.0,30,15.0,65,85,Kharif 2,Rape & Mustard,Satkhira,Low yield
+6.398594934535208,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Bhola,High yield
+7.27931883541462,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Bagerhat,Low yield
+5.777652323222656,22.5,75.0,27,18.0,65,85,Kharif 1,Chalkumra,Sylhet,High yield
+5.616771097666572,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Brahmanbaria,High yield
+5.902633333401366,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Narail,High yield
+3.091042453358316,30.0,75.0,35,25.0,60,90,Kharif 2,Green Palmyra,Rangpur,High yield
+4.418840607796598,21.0,62.5,25,17.0,40,85,Rabi,Cheena,Rangamati,Low yield
+4.394449154672439,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Tangail,High yield
+4.394449154672439,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Sherpur,High yield
+6.052089168924417,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Sunamganj,High yield
+5.003946305945459,18.0,66.5,21,15.0,47,86,Kharif 2,Carrot,Bogura,High yield
+3.4965075614664802,26.5,75.0,35,18.0,70,80,Kharif 2,Pineapple,Cumilla,High yield
+7.642524134232902,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Kurigram,Low yield
+4.174387269895637,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Narail,High yield
+5.988961416889864,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Shariatpur,Low yield
+6.154858094016418,25.0,80.0,32,18.0,75,85,Rabi,Danta,Kishoreganj,High yield
+4.343805421853684,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Kushtia,High yield
+3.332204510175204,27.0,72.5,34,20.0,60,85,Kharif 1,Maize 1,Gopalganj,High yield
+4.060443010546419,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,CoxsBazar,High yield
+5.961005339623274,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Narayanganj,High yield
+7.2909747781429814,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Sherpur,Low yield
+7.20934025660291,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Barishal,High yield
+6.902742737158593,17.0,75.0,24,10.0,60,90,Kharif 2,Cabbage,Kushtia,High yield
+6.954638864880987,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Brahmanbaria,High yield
+8.712101863715663,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Mymensingh,Low yield
+4.356708826689592,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Rajbari,Low yield
+7.961370201719511,26.5,75.0,35,18.0,70,80,Kharif 2,Pineapple,Gazipur,High yield
+9.768011412973678,27.0,72.5,34,20.0,60,85,Kharif 1,Maize 1,Lalmonirhat,High yield
+13.377279976736663,26.0,72.5,40,12.0,60,85,Rabi,Boro,Mymensingh,Low yield
+6.539585955617669,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Gopalganj,Low yield
+4.356708826689592,27.5,85.0,35,20.0,80,90,Rabi,Groundnut,Barishal,Low yield
+4.61512051684126,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Dhaka,Low yield
+2.8903717578961645,26.5,75.0,35,18.0,70,80,Kharif 2,Pineapple,Panchagar,High yield
+4.77912349311153,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Lalmonirhat,Low yield
+4.330733340286331,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Pirojpur,Low yield
+1.3862943611198906,21.5,82.5,38,5.0,70,95,Kharif 1,Dalim,Chattogram,Low yield
+5.863631175598097,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Khulna,Low yield
+2.4849066497880004,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Rajbari,High yield
+10.144863872111397,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Bhola,Low yield
+4.77912349311153,21.0,62.5,25,17.0,40,85,Rabi,Cheena,Bandarban,Low yield
+5.991464547107982,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Pabna,High yield
+5.170483995038151,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Kishoreganj,High yield
+5.288267030694535,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Sunamganj,High yield
+6.898714534329988,25.0,80.0,35,15.0,75,85,Rabi,Banana,Chandpur,High yield
+4.700480365792417,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Chapai Nawabganj,High yield
+5.8805329864007,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Bogura,Low yield
+6.597145701886651,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Khulna,High yield
+5.831882477283517,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Tangail,Low yield
+6.364750756851911,11.5,77.5,15,8.0,65,90,Kharif 1,Mukhi Kachu,Rangamati,High yield
+6.049733455231958,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Rangpur,Low yield
+5.638354669333745,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Panchagar,High yield
+6.656726524178391,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Moulvibazar,High yield
+4.02535169073515,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Meherpur,High yield
+6.641182169740591,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Jamalpur,Low yield
+6.561030665896573,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Natore,High yield
+8.29254851397576,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Manikganj,Low yield
+3.367295829986474,11.5,77.5,15,8.0,65,90,Kharif 1,Mukhi Kachu,Noakhali,Low yield
+5.198497031265826,27.5,72.5,35,20.0,60,85,Kharif 2,Patal,Faridpur,Low yield
+7.927324360309794,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Rajbari,High yield
+6.0063531596017325,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Barishal,High yield
+2.3978952727983707,17.5,67.5,20,15.0,50,85,Kharif 2,Tobacco,Panchagar,Low yield
+2.772588722239781,28.0,35.0,30,26.0,20,50,Kharif 2,Arhar,Natore,Low yield
+6.959398512133975,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Shariatpur,High yield
+3.713572066704308,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Lalmonirhat,High yield
+3.5263605246161616,14.5,82.5,24,5.0,70,95,Kharif 2,Shalgom,Jamalpur,Low yield
+5.8111409929767,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,Gopalganj,High yield
+2.4849066497880004,27.5,35.0,35,20.0,25,45,Kharif 2,Gram,Lakshmipur,Low yield
+4.68213122712422,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Jhenaidah,High yield
+4.532599493153256,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Kurigram,Low yield
+2.9444389791664403,18.0,66.5,21,15.0,47,86,Kharif 2,Carrot,Sunamganj,Low yield
+6.329720905522696,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Moulvibazar,Low yield
+5.0689042022202315,11.5,77.5,15,8.0,65,90,Kharif 1,Mukhi Kachu,Joypurhat,High yield
+7.002155954403621,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Khagrachari,Low yield
+11.016791389947228,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Jamalpur,High yield
+5.739792912179234,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Panchagar,Low yield
+7.089243155027514,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Noakhali,High yield
+5.135798437050262,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Gaibandha,Low yield
+7.088408778675395,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Rangpur,Low yield
+2.0794415416798357,27.5,35.0,35,20.0,25,45,Kharif 2,Gram,Sylhet,Low yield
+5.780743515792329,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Barguna,Low yield
+9.236105579862208,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Shariatpur,Low yield
+6.0473721790462776,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Madaripur,Low yield
+7.055312843339752,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Brahmanbaria,Low yield
+6.98100574072173,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Madaripur,Low yield
+4.564348191467836,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Bagerhat,High yield
+6.089044875446846,25.0,80.0,32,18.0,75,85,Rabi,Danta,Dinajpur,Low yield
+5.986452005284438,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Pabna,High yield
+5.318119993844216,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Natore,Low yield
+5.117993812416755,25.0,72.5,30,20.0,60,85,Kharif 2,Barbati,Thakurgaon,Low yield
+5.455321115357702,20.5,60.0,27,14.0,50,70,Rabi,Maize 2,Brahmanbaria,Low yield
+12.908672508384306,26.0,72.5,40,12.0,60,85,Rabi,Boro,Kishoreganj,Low yield
+3.8712010109078907,14.5,82.5,24,5.0,70,95,Kharif 2,Shalgom,Patuakhali,High yield
+6.680854678790215,26.5,80.0,35,18.0,75,85,Kharif 2,Gourd,Khagrachari,High yield
+6.253828811575473,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Khulna,High yield
+3.58351893845611,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Pabna,Low yield
+5.796057750765372,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Satkhira,Low yield
+3.9512437185814275,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Bagerhat,Low yield
+2.9444389791664403,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Patuakhali,Low yield
+5.247024072160486,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Chapai Nawabganj,High yield
+6.0330862217988015,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Bhola,High yield
+6.331501849893691,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Satkhira,High yield
+4.736198448394496,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Netrokona,Low yield
+7.014814351275545,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Rajshahi,High yield
+9.249080200292113,20.5,60.0,27,14.0,50,70,Rabi,Maize 2,Dhaka,High yield
+8.039802343736485,27.5,35.0,35,20.0,25,45,Kharif 2,Gram,Rajshahi,Low yield
+6.056784013228625,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,CoxsBazar,High yield
+9.106977858981029,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Khulna,Low yield
+5.627621113690637,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Bogura,High yield
+6.1070228877422545,25.5,87.5,27,24.0,85,90,Rabi,Karala,Dhaka,Low yield
+2.4849066497880004,21.5,82.5,38,5.0,70,95,Kharif 1,Dalim,Kishoreganj,Low yield
+6.025865973825314,25.0,80.0,35,15.0,75,85,Rabi,Banana,Shariatpur,High yield
+10.401197541154744,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Shariatpur,Low yield
+5.220355825078325,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Gopalganj,High yield
+6.173786103901937,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Panchagar,Low yield
+5.6131281063880705,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Bhola,Low yield
+6.660575149839686,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Rajbari,High yield
+4.477336814478207,27.5,85.0,35,20.0,80,90,Kharif 1,Malta,Pirojpur,Low yield
+6.68586094706836,20.0,60.0,25,15.0,50,70,Rabi,Boroi,Pabna,High yield
+6.169610732491456,26.5,80.0,35,18.0,75,85,Kharif 2,Gourd,Kushtia,High yield
+12.531104692008832,26.0,72.5,40,12.0,60,85,Rabi,Boro,Brahmanbaria,Low yield
+5.288267030694535,25.5,87.5,27,24.0,85,90,Rabi,Karala,Chandpur,Low yield
+3.332204510175204,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Khulna,High yield
+6.525029657843462,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Pirojpur,High yield
+4.770684624465665,30.0,75.0,35,25.0,60,90,Kharif 2,Green Palmyra,Faridpur,High yield
+4.143134726391533,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Nilphamari,High yield
+8.487764380725425,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Madaripur,Low yield
+5.886104031450156,22.5,75.0,27,18.0,65,85,Kharif 1,Chalkumra,Naogaon,High yield
+1.0986122886681096,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Chandpur,High yield
+7.00397413672268,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Manikganj,Low yield
+6.452048954437226,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Sunamganj,High yield
+3.1780538303479458,30.0,80.0,35,25.0,70,90,Kharif 2,Jamrul,Khagrachari,Low yield
+6.88653164253051,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Manikganj,High yield
+4.143134726391533,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Habiganj,Low yield
+7.543273346705446,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Tangail,Low yield
+6.977281341630747,25.0,80.0,35,15.0,75,85,Rabi,Banana,Rajbari,High yield
+6.093569770045136,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Jamalpur,Low yield
+6.470799503782602,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Dinajpur,Low yield
+5.891644211825771,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Pirojpur,High yield
+4.007333185232471,20.0,67.5,25,15.0,65,70,Rabi,Onion,Khagrachari,Low yield
+2.5649493574615367,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Rangpur,High yield
+5.707110264748875,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Rangamati,High yield
+3.1780538303479458,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Pirojpur,High yield
+5.19295685089021,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Sunamganj,High yield
+5.017279836814924,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Narsingdi,Low yield
+4.564348191467836,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Joypurhat,High yield
+5.187385805840755,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Sherpur,Low yield
+3.4965075614664802,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Satkhira,Low yield
+7.198931240688173,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Barguna,Low yield
+3.332204510175204,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Lakshmipur,High yield
+3.4339872044851463,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Chuadanga,High yield
+6.1903154058531475,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Jhallokati,Low yield
+6.45833828334479,22.5,75.0,27,18.0,65,85,Kharif 1,Chalkumra,Sherpur,High yield
+5.673323267171493,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Rangpur,Low yield
+6.267200548541362,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Munshiganj,Low yield
+1.0986122886681096,27.5,85.0,35,20.0,80,90,Kharif 1,Malta,Sirajganj,High yield
+6.137727054086234,29.0,67.5,35,23.0,50,85,Kharif 1,Guava,Sylhet,High yield
+5.6131281063880705,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Gaibandha,Low yield
+7.816416983691801,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Pabna,High yield
+6.194405391104672,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Jhenaidah,High yield
+6.799055862058796,22.5,82.5,30,15.0,75,90,Kharif 2,Motor,Narail,Low yield
+5.937536205082426,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Munshiganj,Low yield
+11.883543747185572,26.0,72.5,40,12.0,60,85,Rabi,Boro,Thakurgaon,Low yield
+6.421622267806518,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Chandpur,High yield
+4.02535169073515,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Faridpur,High yield
+10.19828177359369,26.0,72.5,40,12.0,60,85,Rabi,Boro,Khagrachari,Low yield
+11.864131481550345,26.0,72.5,40,12.0,60,85,Rabi,Boro,Khulna,Low yield
+5.765191102784844,22.5,82.5,30,15.0,75,90,Kharif 2,Motor,Feni,Low yield
+7.971085753505607,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Tangail,High yield
+2.833213344056216,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Dhaka,High yield
+7.628031126930335,22.5,60.0,30,15.0,50,70,Rabi,Chili,Jashore,Low yield
+9.807857321520878,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Bogura,High yield
+4.795790545596741,30.0,75.0,35,25.0,60,90,Kharif 2,Green Palmyra,Magura,High yield
+13.005510409101184,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Chattogram,Low yield
+9.007734471879521,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Lalmonirhat,High yield
+10.879951039444416,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Natore,High yield
+4.07753744390572,21.0,62.5,25,17.0,40,85,Rabi,Cheena,Bhola,Low yield
+5.720311776607412,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Jamalpur,High yield
+5.062595033026967,25.0,80.0,32,18.0,75,85,Rabi,Danta Shak,Gazipur,Low yield
+6.641182169740591,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Moulvibazar,High yield
+6.951772164398911,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Gopalganj,High yield
+5.71042701737487,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Rangamati,Low yield
+2.9444389791664403,22.5,82.5,30,15.0,75,90,Kharif 2,Motor,Barguna,Low yield
+10.684805853989356,22.5,75.0,30,15.0,65,85,Kharif 2,Rape & Mustard,Pabna,Low yield
+5.68697535633982,26.5,75.0,35,18.0,60,90,Kharif 2,Cucumber,Noakhali,Low yield
+6.148468295917647,26.5,75.0,35,18.0,70,80,Kharif 2,Pineapple,Habiganj,High yield
+5.236441962829949,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Netrokona,Low yield
+6.682108597449809,20.5,60.0,27,14.0,50,70,Rabi,Maize 2,Faridpur,Low yield
+9.891263137913406,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Narayanganj,Low yield
+6.818924065275521,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Tangail,High yield
+4.51085950651685,27.5,85.0,35,20.0,80,90,Kharif 1,Malta,Rangamati,High yield
+6.313548046277095,15.0,90.0,20,10.0,85,95,Kharif 2,Lentil,Chandpur,Low yield
+8.400884069015854,31.5,70.0,36,27.0,50,90,Kharif 1,Mango,Kushtia,High yield
+5.402677381872279,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Bogura,High yield
+7.240649694255466,20.5,60.0,27,14.0,50,70,Rabi,Maize 2,Jashore,High yield
+5.5093883366279774,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Panchagar,Low yield
+5.62040086571715,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Lalmonirhat,Low yield
+1.9459101490553132,27.5,72.5,35,20.0,60,85,Kharif 2,Patal,Sunamganj,Low yield
+7.116394144093465,17.75,55.0,20,15.5,50,60,Rabi,Wheat,Cumilla,Low yield
+1.791759469228055,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Nilphamari,High yield
+1.6094379124341003,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Bogura,High yield
+4.77912349311153,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Dhaka,High yield
+3.970291913552122,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Chuadanga,Low yield
+10.141677339388904,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Satkhira,High yield
+3.1780538303479458,32.5,65.0,40,25.0,50,80,Kharif 1,Taramind,Habiganj,Low yield
+6.270988431858299,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Lalmonirhat,High yield
+5.993961427306569,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Sunamganj,High yield
+5.2574953720277815,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Shariatpur,Low yield
+0.6931471805599453,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Sirajganj,High yield
+6.398594934535208,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Jhenaidah,High yield
+6.364750756851911,26.5,80.0,35,18.0,75,85,Kharif 2,Gourd,Moulvibazar,High yield
+7.553286605600419,25.0,80.0,32,18.0,75,85,Rabi,Danta,Tangail,High yield
+6.787844982309579,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Thakurgaon,Low yield
+5.3706380281276624,30.0,80.0,35,25.0,70,90,Kharif 2,Betelnut,Habiganj,High yield
+6.111467339502679,34.5,82.5,47,22.0,70,95,Kharif 1,Jack Fruit,Sylhet,High yield
+5.099866427824199,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Dinajpur,Low yield
+4.990432586778736,29.0,67.5,35,23.0,50,85,Kharif 1,Guava,Thakurgaon,High yield
+4.74493212836325,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Moulvibazar,Low yield
+6.790097235513905,19.0,77.5,30,8.0,70,85,Kharif 2,Cauliflower,Munshiganj,High yield
+6.240275845170769,25.0,70.0,30,20.0,60,80,Kharif 1,Green Coconut,Jamalpur,High yield
+8.709134991587183,17.5,67.5,20,15.0,50,85,Kharif 2,Tobacco,Meherpur,Low yield
+4.51085950651685,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Bagerhat,High yield
+4.74493212836325,17.5,77.5,25,10.0,60,95,Rabi,Lemon,Sherpur,High yield
+5.908082938168931,21.0,70.0,30,12.0,65,75,Kharif 2,Puishak,Sherpur,High yield
+6.19644412779452,20.0,80.0,30,10.0,75,85,Kharif 1,Lady’s Finger,Panchagar,High yield
+7.084226422097916,16.0,67.5,22,10.0,60,75,Kharif 1,Beans,Kishoreganj,High yield
+4.672828834461906,27.5,72.5,35,20.0,60,85,Kharif 2,Patal,Khulna,Low yield
+5.214935757608986,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Meherpur,High yield
+10.392742186373976,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Gaibandha,High yield
+9.051696278536586,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Kushtia,High yield
+6.535241271013659,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Habiganj,Low yield
+4.605170185988092,30.0,80.0,35,25.0,70,90,Kharif 2,Jamrul,Cumilla,High yield
+7.467942332285852,20.0,67.5,25,15.0,60,75,Rabi,Ginger,Chattogram,High yield
+4.795790545596741,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Magura,Low yield
+5.484796933490655,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Bandarban,Low yield
+5.786897381366708,21.0,70.0,30,12.0,65,75,Kharif 2,Palong Shak,Kurigram,High yield
+1.791759469228055,21.5,82.5,38,5.0,70,95,Kharif 1,Dalim,Naogaon,High yield
+6.1463292576688975,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Faridpur,High yield
+5.4680601411351315,22.5,75.0,30,15.0,65,85,Kharif 2,Rape & Mustard,Lakshmipur,Low yield
+3.295836866004329,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Pabna,Low yield
+6.583409222158765,25.0,80.0,32,18.0,75,85,Rabi,Danta,Jhenaidah,High yield
+4.143134726391533,11.5,77.5,15,8.0,65,90,Kharif 1,Mukhi Kachu,Brahmanbaria,Low yield
+1.6094379124341003,30.0,75.0,35,25.0,60,90,Kharif 2,Green Palmyra,CoxsBazar,High yield
+4.812184355372417,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Feni,Low yield
+5.91350300563827,22.5,75.0,27,18.0,65,85,Kharif 1,Chalkumra,Netrokona,High yield
+4.574710978503383,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Khulna,High yield
+1.3862943611198906,27.5,35.0,35,20.0,25,45,Kharif 2,Gram,Narsingdi,Low yield
+3.1780538303479458,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Joypurhat,Low yield
+2.772588722239781,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Brahmanbaria,Low yield
+3.912023005428146,28.0,35.0,30,26.0,20,50,Kharif 2,Arhar,Gaibandha,Low yield
+6.182084906716632,20.0,75.0,25,15.0,70,80,Rabi,Lal Shak,Sunamganj,High yield
+6.016157159698354,27.5,85.0,35,20.0,80,90,Rabi,Groundnut,Lalmonirhat,Low yield
+9.39897529082673,17.5,67.5,20,15.0,50,85,Kharif 2,Tobacco,Nilphamari,Low yield
+7.723120092266331,27.0,72.5,34,20.0,60,85,Kharif 1,Maize 1,Chapai Nawabganj,Low yield
+2.0794415416798357,21.5,82.5,38,5.0,70,95,Kharif 1,Dalim,Rangpur,High yield
+3.4011973816621555,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Khulna,Low yield
+6.748759547491679,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Bagerhat,High yield
+3.6375861597263857,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Lalmonirhat,High yield
+6.738152494595957,29.0,65.0,38,20.0,45,85,Kharif 2,Sugarcane,Madaripur,High yield
+2.995732273553991,25.0,70.0,30,20.0,60,80,Kharif 1,Amra,Panchagar,High yield
+2.4849066497880004,27.5,35.0,35,20.0,25,45,Kharif 2,Gram,Lalmonirhat,Low yield
+11.630112767657403,26.0,72.5,40,12.0,60,85,Kharif 2,Aman,Gazipur,Low yield
+4.59511985013459,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Shariatpur,High yield
+6.396929655216146,31.0,45.0,35,27.0,40,50,Rabi,Sesame,Madaripur,Low yield
+4.941642422609304,25.5,87.5,27,24.0,85,90,Rabi,Karala,Patuakhali,Low yield
+9.813891018724371,20.0,67.5,25,15.0,65,70,Rabi,Onion,Manikganj,High yield
+2.4849066497880004,30.0,70.0,35,25.0,60,80,Kharif 2,Mug,Nilphamari,Low yield
+5.488937726156687,29.0,67.5,35,23.0,50,85,Kharif 1,Guava,Faridpur,High yield
+6.424869023905388,26.5,80.0,35,18.0,75,85,Kharif 2,Gourd,Sirajganj,High yield
+3.4011973816621555,24.0,70.0,38,10.0,60,80,Kharif 1,Safeda,Magura,High yield
+6.68586094706836,20.5,72.5,35,6.0,60,85,Kharif 1,Date Palm,Jhallokati,Low yield
+4.553876891600541,23.5,61.0,32,15.0,52,70,Kharif 2,Oal Kachu,Naogaon,Low yield
+6.375024819828097,25.0,70.0,30,20.0,60,80,Kharif 1,Wood Apple,Chattogram,Low yield
+2.5649493574615367,27.5,85.0,35,20.0,80,90,Rabi,Groundnut,Sylhet,Low yield
+6.421622267806518,20.0,60.0,25,15.0,50,70,Rabi,Pumpkin,Dinajpur,High yield
+4.442651256490317,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Bagerhat,High yield
+5.3981627015177525,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Kishoreganj,High yield
+5.043425116919247,20.5,80.0,24,17.0,70,90,Rabi,Sweet Potato,Munshiganj,High yield
+5.225746673713202,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,Panchagar,High yield
+4.127134385045092,27.5,90.0,35,20.0,80,100,Kharif 1,Kolmi Shak,Naogaon,Low yield
+3.8066624897703196,20.0,80.0,25,15.0,70,90,Rabi,Laushak,Magura,High yield
+5.389071729816501,30.0,75.0,35,25.0,60,90,Kharif 2,Green Palmyra,Chandpur,High yield
+4.1588830833596715,25.0,72.5,30,20.0,60,85,Kharif 1,Kakrol,Munshiganj,Low yield
+5.945420608606575,23.0,80.0,28,18.0,70,90,Kharif 1,Jhinga,Khulna,Low yield
+7.118826249062078,25.0,70.0,30,20.0,60,80,Kharif 1,Green Papaya,Mymensingh,High yield
+4.804021044733257,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Noakhali,Low yield
+5.771441123130016,20.0,60.0,25,15.0,50,70,Rabi,Boroi,Rajbari,Low yield
+5.049856007249537,30.0,80.0,35,25.0,70,90,Kharif 1,Ripe Papaya,Jamalpur,High yield
+8.95686647085414,22.5,60.0,30,15.0,50,70,Rabi,Chili,Noakhali,Low yield
+8.225770799348734,26.0,72.5,40,12.0,60,85,Kharif 1,Aus,Narsingdi,Low yield
+6.473890696352274,25.0,67.5,30,20.0,65,70,Kharif 2,Garlic,Satkhira,High yield
+8.065265208897733,30.0,75.0,40,20.0,70,80,Kharif 1,Jute,Khulna,High yield
+6.966024187106113,16.0,85.0,22,10.0,75,95,Kharif 2,Radish,Dhaka,High yield
+7.458186157340487,27.5,35.0,35,20.0,25,45,Kharif 2,Mashkalai,Meherpur,Low yield
+4.997212273764115,25.0,70.0,30,20.0,65,75,Kharif 2,Black Berry,Jhenaidah,High yield
+11.369297559379882,26.0,72.5,40,12.0,60,85,Rabi,Boro,Kushtia,Low yield
+5.062595033026967,27.5,80.0,30,25.0,70,90,Kharif 1,Jambura,CoxsBazar,High yield
+9.527848201325206,27.0,72.5,34,20.0,60,85,Kharif 1,Maize 1,Manikganj,Low yield
+5.840641657373398,22.5,75.0,27,18.0,65,85,Kharif 1,Chalkumra,Jhallokati,High yield

@@ -1,0 +1,20 @@
+# Virtual environments & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Temporary archives & staging folders
+results_and_models.zip
+project_colab.zip
+kaggle_upload/
+SPAS_Colab_Run.ipynb
+results/clf_log.txt
+results/clf_err.txt
+
+# Ignore uncompressed 55 MB duplicate (app loads models/classifier.joblib.gz)
+models/classifier.joblib
+
+# OS files
+.DS_Store
+Thumbs.db

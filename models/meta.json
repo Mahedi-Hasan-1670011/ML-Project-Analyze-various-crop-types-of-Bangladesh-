@@ -1,0 +1,825 @@
+{
+  "classification": {
+    "algorithm": "Random Forest",
+    "accuracy": 0.8313397129186603,
+    "f1_macro": 0.8312525499796002,
+    "roc_auc": 0.9146654151690666,
+    "params": {
+      "model__n_estimators": "400",
+      "model__min_samples_leaf": "1",
+      "model__max_depth": "None"
+    },
+    "yield_threshold": 2.5349108438731083
+  },
+  "regression": {
+    "algorithm": "Multiple Linear Regression",
+    "r2_log": 0.9462145276214764,
+    "rmse_log": 0.5536259412407644,
+    "mae_log": 0.38570541835873146,
+    "r2_tonnes": 0.9625913481701422,
+    "mae_tonnes": 3905.037737875852,
+    "params": {}
+  },
+  "clustering": {
+    "algorithm": "K-Means (added)",
+    "k": 5,
+    "silhouette_test": 0.2559984819996338
+  },
+  "lookups": {
+    "districts": [
+      "Bagerhat",
+      "Bandarban",
+      "Barguna",
+      "Barishal",
+      "Bhola",
+      "Bogura",
+      "Brahmanbaria",
+      "Chandpur",
+      "Chapai Nawabganj",
+      "Chattogram",
+      "Chuadanga",
+      "CoxsBazar",
+      "Cumilla",
+      "Dhaka",
+      "Dinajpur",
+      "Faridpur",
+      "Feni",
+      "Gaibandha",
+      "Gazipur",
+      "Gopalganj",
+      "Habiganj",
+      "Jamalpur",
+      "Jashore",
+      "Jhallokati",
+      "Jhenaidah",
+      "Joypurhat",
+      "Khagrachari",
+      "Khulna",
+      "Kishoreganj",
+      "Kurigram",
+      "Kushtia",
+      "Lakshmipur",
+      "Lalmonirhat",
+      "Madaripur",
+      "Magura",
+      "Manikganj",
+      "Meherpur",
+      "Moulvibazar",
+      "Munshiganj",
+      "Mymensingh",
+      "Naogaon",
+      "Narail",
+      "Narayanganj",
+      "Narsingdi",
+      "Natore",
+      "Netrokona",
+      "Nilphamari",
+      "Noakhali",
+      "Pabna",
+      "Panchagar",
+      "Patuakhali",
+      "Pirojpur",
+      "Rajbari",
+      "Rajshahi",
+      "Rangamati",
+      "Rangpur",
+      "Satkhira",
+      "Shariatpur",
+      "Sherpur",
+      "Sirajganj",
+      "Sunamganj",
+      "Sylhet",
+      "Tangail",
+      "Thakurgaon"
+    ],
+    "crops": [
+      "Aman",
+      "Amra",
+      "Arhar",
+      "Aus",
+      "Banana",
+      "Barbati",
+      "Beans",
+      "Betelnut",
+      "Black Berry",
+      "Boro",
+      "Boroi",
+      "Cabbage",
+      "Carrot",
+      "Cauliflower",
+      "Chalkumra",
+      "Cheena",
+      "Chili",
+      "Cucumber",
+      "Dalim",
+      "Danta",
+      "Danta Shak",
+      "Date Palm",
+      "Garlic",
+      "Ginger",
+      "Gourd",
+      "Gram",
+      "Green Coconut",
+      "Green Palmyra",
+      "Green Papaya",
+      "Groundnut",
+      "Guava",
+      "Jack Fruit",
+      "Jambura",
+      "Jamrul",
+      "Jhinga",
+      "Jute",
+      "Kakrol",
+      "Karala",
+      "Kolmi Shak",
+      "Lady\u2019s Finger",
+      "Lal Shak",
+      "Laushak",
+      "Lemon",
+      "Lentil",
+      "Maize 1",
+      "Maize 2",
+      "Malta",
+      "Mango",
+      "Mashkalai",
+      "Motor",
+      "Mug",
+      "Mukhi Kachu",
+      "Oal Kachu",
+      "Onion",
+      "Palmyra Palm",
+      "Palong Shak",
+      "Patal",
+      "Pineapple",
+      "Puishak",
+      "Pumpkin",
+      "Radish",
+      "Rape & Mustard",
+      "Ripe Papaya",
+      "Safeda",
+      "Sesame",
+      "Shalgom",
+      "Sugarcane",
+      "Sweet Potato",
+      "Taramind",
+      "Tobacco",
+      "Wheat",
+      "Wood Apple"
+    ],
+    "seasons": [
+      "Kharif 1",
+      "Kharif 2",
+      "Rabi"
+    ],
+    "crop_climate": {
+      "Aman": {
+        "Avg Temp": 26.0,
+        "Avg Humidity": 72.5,
+        "Max Temp": 40,
+        "Min Temp": 12.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 2"
+      },
+      "Amra": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 70.0,
+        "Max Temp": 30,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 80,
+        "Season": "Kharif 1"
+      },
+      "Arhar": {
+        "Avg Temp": 28.0,
+        "Avg Humidity": 35.0,
+        "Max Temp": 30,
+        "Min Temp": 26.0,
+        "Max Relative Humidity": 20,
+        "Min Relative Humidity": 50,
+        "Season": "Kharif 2"
+      },
+      "Aus": {
+        "Avg Temp": 26.0,
+        "Avg Humidity": 72.5,
+        "Max Temp": 40,
+        "Min Temp": 12.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 1"
+      },
+      "Banana": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 80.0,
+        "Max Temp": 35,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 75,
+        "Min Relative Humidity": 85,
+        "Season": "Rabi"
+      },
+      "Barbati": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 72.5,
+        "Max Temp": 30,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 2"
+      },
+      "Beans": {
+        "Avg Temp": 16.0,
+        "Avg Humidity": 67.5,
+        "Max Temp": 22,
+        "Min Temp": 10.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 75,
+        "Season": "Kharif 1"
+      },
+      "Betelnut": {
+        "Avg Temp": 30.0,
+        "Avg Humidity": 80.0,
+        "Max Temp": 35,
+        "Min Temp": 25.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 2"
+      },
+      "Black Berry": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 70.0,
+        "Max Temp": 30,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 65,
+        "Min Relative Humidity": 75,
+        "Season": "Kharif 2"
+      },
+      "Boro": {
+        "Avg Temp": 26.0,
+        "Avg Humidity": 72.5,
+        "Max Temp": 40,
+        "Min Temp": 12.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 85,
+        "Season": "Rabi"
+      },
+      "Boroi": {
+        "Avg Temp": 20.0,
+        "Avg Humidity": 60.0,
+        "Max Temp": 25,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 50,
+        "Min Relative Humidity": 70,
+        "Season": "Rabi"
+      },
+      "Cabbage": {
+        "Avg Temp": 17.0,
+        "Avg Humidity": 75.0,
+        "Max Temp": 24,
+        "Min Temp": 10.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 2"
+      },
+      "Carrot": {
+        "Avg Temp": 18.0,
+        "Avg Humidity": 66.5,
+        "Max Temp": 21,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 47,
+        "Min Relative Humidity": 86,
+        "Season": "Kharif 2"
+      },
+      "Cauliflower": {
+        "Avg Temp": 19.0,
+        "Avg Humidity": 77.5,
+        "Max Temp": 30,
+        "Min Temp": 8.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 2"
+      },
+      "Chalkumra": {
+        "Avg Temp": 22.5,
+        "Avg Humidity": 75.0,
+        "Max Temp": 27,
+        "Min Temp": 18.0,
+        "Max Relative Humidity": 65,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 1"
+      },
+      "Cheena": {
+        "Avg Temp": 21.0,
+        "Avg Humidity": 62.5,
+        "Max Temp": 25,
+        "Min Temp": 17.0,
+        "Max Relative Humidity": 40,
+        "Min Relative Humidity": 85,
+        "Season": "Rabi"
+      },
+      "Chili": {
+        "Avg Temp": 22.5,
+        "Avg Humidity": 60.0,
+        "Max Temp": 30,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 50,
+        "Min Relative Humidity": 70,
+        "Season": "Rabi"
+      },
+      "Cucumber": {
+        "Avg Temp": 26.5,
+        "Avg Humidity": 75.0,
+        "Max Temp": 35,
+        "Min Temp": 18.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 2"
+      },
+      "Dalim": {
+        "Avg Temp": 21.5,
+        "Avg Humidity": 82.5,
+        "Max Temp": 38,
+        "Min Temp": 5.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 95,
+        "Season": "Kharif 1"
+      },
+      "Danta": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 80.0,
+        "Max Temp": 32,
+        "Min Temp": 18.0,
+        "Max Relative Humidity": 75,
+        "Min Relative Humidity": 85,
+        "Season": "Rabi"
+      },
+      "Danta Shak": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 80.0,
+        "Max Temp": 32,
+        "Min Temp": 18.0,
+        "Max Relative Humidity": 75,
+        "Min Relative Humidity": 85,
+        "Season": "Rabi"
+      },
+      "Date Palm": {
+        "Avg Temp": 20.5,
+        "Avg Humidity": 72.5,
+        "Max Temp": 35,
+        "Min Temp": 6.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 1"
+      },
+      "Garlic": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 67.5,
+        "Max Temp": 30,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 65,
+        "Min Relative Humidity": 70,
+        "Season": "Kharif 2"
+      },
+      "Ginger": {
+        "Avg Temp": 20.0,
+        "Avg Humidity": 67.5,
+        "Max Temp": 25,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 75,
+        "Season": "Rabi"
+      },
+      "Gourd": {
+        "Avg Temp": 26.5,
+        "Avg Humidity": 80.0,
+        "Max Temp": 35,
+        "Min Temp": 18.0,
+        "Max Relative Humidity": 75,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 2"
+      },
+      "Gram": {
+        "Avg Temp": 27.5,
+        "Avg Humidity": 35.0,
+        "Max Temp": 35,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 25,
+        "Min Relative Humidity": 45,
+        "Season": "Kharif 2"
+      },
+      "Green Coconut": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 70.0,
+        "Max Temp": 30,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 80,
+        "Season": "Kharif 1"
+      },
+      "Green Palmyra": {
+        "Avg Temp": 30.0,
+        "Avg Humidity": 75.0,
+        "Max Temp": 35,
+        "Min Temp": 25.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 2"
+      },
+      "Green Papaya": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 70.0,
+        "Max Temp": 30,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 80,
+        "Season": "Kharif 1"
+      },
+      "Groundnut": {
+        "Avg Temp": 27.5,
+        "Avg Humidity": 85.0,
+        "Max Temp": 35,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 80,
+        "Min Relative Humidity": 90,
+        "Season": "Rabi"
+      },
+      "Guava": {
+        "Avg Temp": 29.0,
+        "Avg Humidity": 67.5,
+        "Max Temp": 35,
+        "Min Temp": 23.0,
+        "Max Relative Humidity": 50,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 1"
+      },
+      "Jack Fruit": {
+        "Avg Temp": 34.5,
+        "Avg Humidity": 82.5,
+        "Max Temp": 47,
+        "Min Temp": 22.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 95,
+        "Season": "Kharif 1"
+      },
+      "Jambura": {
+        "Avg Temp": 27.5,
+        "Avg Humidity": 80.0,
+        "Max Temp": 30,
+        "Min Temp": 25.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 1"
+      },
+      "Jamrul": {
+        "Avg Temp": 30.0,
+        "Avg Humidity": 80.0,
+        "Max Temp": 35,
+        "Min Temp": 25.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 2"
+      },
+      "Jhinga": {
+        "Avg Temp": 23.0,
+        "Avg Humidity": 80.0,
+        "Max Temp": 28,
+        "Min Temp": 18.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 1"
+      },
+      "Jute": {
+        "Avg Temp": 30.0,
+        "Avg Humidity": 75.0,
+        "Max Temp": 40,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 80,
+        "Season": "Kharif 1"
+      },
+      "Kakrol": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 72.5,
+        "Max Temp": 30,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 1"
+      },
+      "Karala": {
+        "Avg Temp": 25.5,
+        "Avg Humidity": 87.5,
+        "Max Temp": 27,
+        "Min Temp": 24.0,
+        "Max Relative Humidity": 85,
+        "Min Relative Humidity": 90,
+        "Season": "Rabi"
+      },
+      "Kolmi Shak": {
+        "Avg Temp": 27.5,
+        "Avg Humidity": 90.0,
+        "Max Temp": 35,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 80,
+        "Min Relative Humidity": 100,
+        "Season": "Kharif 1"
+      },
+      "Lady\u2019s Finger": {
+        "Avg Temp": 20.0,
+        "Avg Humidity": 80.0,
+        "Max Temp": 30,
+        "Min Temp": 10.0,
+        "Max Relative Humidity": 75,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 1"
+      },
+      "Lal Shak": {
+        "Avg Temp": 20.0,
+        "Avg Humidity": 75.0,
+        "Max Temp": 25,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 80,
+        "Season": "Rabi"
+      },
+      "Laushak": {
+        "Avg Temp": 20.0,
+        "Avg Humidity": 80.0,
+        "Max Temp": 25,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 90,
+        "Season": "Rabi"
+      },
+      "Lemon": {
+        "Avg Temp": 17.5,
+        "Avg Humidity": 77.5,
+        "Max Temp": 25,
+        "Min Temp": 10.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 95,
+        "Season": "Rabi"
+      },
+      "Lentil": {
+        "Avg Temp": 15.0,
+        "Avg Humidity": 90.0,
+        "Max Temp": 20,
+        "Min Temp": 10.0,
+        "Max Relative Humidity": 85,
+        "Min Relative Humidity": 95,
+        "Season": "Kharif 2"
+      },
+      "Maize 1": {
+        "Avg Temp": 27.0,
+        "Avg Humidity": 72.5,
+        "Max Temp": 34,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 1"
+      },
+      "Maize 2": {
+        "Avg Temp": 20.5,
+        "Avg Humidity": 60.0,
+        "Max Temp": 27,
+        "Min Temp": 14.0,
+        "Max Relative Humidity": 50,
+        "Min Relative Humidity": 70,
+        "Season": "Rabi"
+      },
+      "Malta": {
+        "Avg Temp": 27.5,
+        "Avg Humidity": 85.0,
+        "Max Temp": 35,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 80,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 1"
+      },
+      "Mango": {
+        "Avg Temp": 31.5,
+        "Avg Humidity": 70.0,
+        "Max Temp": 36,
+        "Min Temp": 27.0,
+        "Max Relative Humidity": 50,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 1"
+      },
+      "Mashkalai": {
+        "Avg Temp": 27.5,
+        "Avg Humidity": 35.0,
+        "Max Temp": 35,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 25,
+        "Min Relative Humidity": 45,
+        "Season": "Kharif 2"
+      },
+      "Motor": {
+        "Avg Temp": 22.5,
+        "Avg Humidity": 82.5,
+        "Max Temp": 30,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 75,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 2"
+      },
+      "Mug": {
+        "Avg Temp": 30.0,
+        "Avg Humidity": 70.0,
+        "Max Temp": 35,
+        "Min Temp": 25.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 80,
+        "Season": "Kharif 2"
+      },
+      "Mukhi Kachu": {
+        "Avg Temp": 11.5,
+        "Avg Humidity": 77.5,
+        "Max Temp": 15,
+        "Min Temp": 8.0,
+        "Max Relative Humidity": 65,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 1"
+      },
+      "Oal Kachu": {
+        "Avg Temp": 23.5,
+        "Avg Humidity": 61.0,
+        "Max Temp": 32,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 52,
+        "Min Relative Humidity": 70,
+        "Season": "Kharif 2"
+      },
+      "Onion": {
+        "Avg Temp": 20.0,
+        "Avg Humidity": 67.5,
+        "Max Temp": 25,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 65,
+        "Min Relative Humidity": 70,
+        "Season": "Rabi"
+      },
+      "Palmyra Palm": {
+        "Avg Temp": 20.0,
+        "Avg Humidity": 60.0,
+        "Max Temp": 25,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 50,
+        "Min Relative Humidity": 70,
+        "Season": "Rabi"
+      },
+      "Palong Shak": {
+        "Avg Temp": 21.0,
+        "Avg Humidity": 70.0,
+        "Max Temp": 30,
+        "Min Temp": 12.0,
+        "Max Relative Humidity": 65,
+        "Min Relative Humidity": 75,
+        "Season": "Kharif 2"
+      },
+      "Patal": {
+        "Avg Temp": 27.5,
+        "Avg Humidity": 72.5,
+        "Max Temp": 35,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 2"
+      },
+      "Pineapple": {
+        "Avg Temp": 26.5,
+        "Avg Humidity": 75.0,
+        "Max Temp": 35,
+        "Min Temp": 18.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 80,
+        "Season": "Kharif 2"
+      },
+      "Puishak": {
+        "Avg Temp": 21.0,
+        "Avg Humidity": 70.0,
+        "Max Temp": 30,
+        "Min Temp": 12.0,
+        "Max Relative Humidity": 65,
+        "Min Relative Humidity": 75,
+        "Season": "Kharif 2"
+      },
+      "Pumpkin": {
+        "Avg Temp": 20.0,
+        "Avg Humidity": 60.0,
+        "Max Temp": 25,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 50,
+        "Min Relative Humidity": 70,
+        "Season": "Rabi"
+      },
+      "Radish": {
+        "Avg Temp": 16.0,
+        "Avg Humidity": 85.0,
+        "Max Temp": 22,
+        "Min Temp": 10.0,
+        "Max Relative Humidity": 75,
+        "Min Relative Humidity": 95,
+        "Season": "Kharif 2"
+      },
+      "Rape & Mustard": {
+        "Avg Temp": 22.5,
+        "Avg Humidity": 75.0,
+        "Max Temp": 30,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 65,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 2"
+      },
+      "Ripe Papaya": {
+        "Avg Temp": 30.0,
+        "Avg Humidity": 80.0,
+        "Max Temp": 35,
+        "Min Temp": 25.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 90,
+        "Season": "Kharif 1"
+      },
+      "Safeda": {
+        "Avg Temp": 24.0,
+        "Avg Humidity": 70.0,
+        "Max Temp": 38,
+        "Min Temp": 10.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 80,
+        "Season": "Kharif 1"
+      },
+      "Sesame": {
+        "Avg Temp": 31.0,
+        "Avg Humidity": 45.0,
+        "Max Temp": 35,
+        "Min Temp": 27.0,
+        "Max Relative Humidity": 40,
+        "Min Relative Humidity": 50,
+        "Season": "Rabi"
+      },
+      "Shalgom": {
+        "Avg Temp": 14.5,
+        "Avg Humidity": 82.5,
+        "Max Temp": 24,
+        "Min Temp": 5.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 95,
+        "Season": "Kharif 2"
+      },
+      "Sugarcane": {
+        "Avg Temp": 29.0,
+        "Avg Humidity": 65.0,
+        "Max Temp": 38,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 45,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 2"
+      },
+      "Sweet Potato": {
+        "Avg Temp": 20.5,
+        "Avg Humidity": 80.0,
+        "Max Temp": 24,
+        "Min Temp": 17.0,
+        "Max Relative Humidity": 70,
+        "Min Relative Humidity": 90,
+        "Season": "Rabi"
+      },
+      "Taramind": {
+        "Avg Temp": 32.5,
+        "Avg Humidity": 65.0,
+        "Max Temp": 40,
+        "Min Temp": 25.0,
+        "Max Relative Humidity": 50,
+        "Min Relative Humidity": 80,
+        "Season": "Kharif 1"
+      },
+      "Tobacco": {
+        "Avg Temp": 17.5,
+        "Avg Humidity": 67.5,
+        "Max Temp": 20,
+        "Min Temp": 15.0,
+        "Max Relative Humidity": 50,
+        "Min Relative Humidity": 85,
+        "Season": "Kharif 2"
+      },
+      "Wheat": {
+        "Avg Temp": 17.75,
+        "Avg Humidity": 55.0,
+        "Max Temp": 20,
+        "Min Temp": 15.5,
+        "Max Relative Humidity": 50,
+        "Min Relative Humidity": 60,
+        "Season": "Rabi"
+      },
+      "Wood Apple": {
+        "Avg Temp": 25.0,
+        "Avg Humidity": 70.0,
+        "Max Temp": 30,
+        "Min Temp": 20.0,
+        "Max Relative Humidity": 60,
+        "Min Relative Humidity": 80,
+        "Season": "Kharif 1"
+      }
+    }
+  }
+}
