@@ -13,7 +13,7 @@ import pandas as pd
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "src"))  # needed if custom clustering_algos classes are unpickled
+sys.path.insert(0, str(ROOT / "src"))
 CLIMATE = [
     "Avg Temp",
     "Avg Humidity",
@@ -41,23 +41,93 @@ def _load_joblib(path_no_gz: Path):
     return joblib.load(path_no_gz)
 
 
+def _fit_from_clean_data(meta_data: dict):
+    """Fast (~1 s) exact fallback if cloud scikit-learn version differs from Kaggle's pickle."""
+    from sklearn.cluster import KMeans
+    from sklearn.compose import TransformedTargetRegressor
+    from sklearn.ensemble import RandomForestClassifier
+    from sklearn.linear_model import LinearRegression
+    from sklearn.pipeline import Pipeline
+    from sklearn.preprocessing import LabelEncoder, StandardScaler
+    import common as C
+
+    df = C.load_clean()
+    df["Yield"] = df["Production"] / df["Area"]
+    thr = float(df["Yield"].median())
+    le = LabelEncoder().fit(["Low yield", "High yield"])
+    y = le.transform(np.where(df["Yield"] > thr, "High yield", "Low yield"))
+    Xtr, _, ytr, _ = C.split(df[C.CLF_NUM + C.CLF_CAT], y, stratify=y)
+    clf_pipe = Pipeline(
+        [
+            ("prep", C.make_preprocessor(C.CLF_NUM, C.CLF_CAT)),
+            ("model", RandomForestClassifier(n_estimators=400, min_samples_leaf=1, random_state=C.SEED, n_jobs=-1)),
+        ]
+    ).fit(Xtr, ytr)
+    clf_obj = {"pipeline": clf_pipe, "classes": list(le.classes_), "yield_threshold": thr}
+
+    Xr_tr, _, yr_tr, _ = C.split(df[C.REG_NUM + C.REG_CAT], df["Production"])
+    reg_obj = TransformedTargetRegressor(
+        regressor=Pipeline([("prep", C.make_preprocessor(C.REG_NUM, C.REG_CAT)), ("model", LinearRegression())]),
+        func=np.log1p,
+        inverse_func=np.expm1,
+    ).fit(Xr_tr, yr_tr)
+
+    dfc = df.copy()
+    dfc["log_Yield"] = dfc["log_Production"] - dfc["log_Area"]
+    Xc_tr, _, _, _ = C.split(dfc[C.CLU_COLS], np.arange(len(dfc)))
+    sc = StandardScaler().fit(Xc_tr)
+    k = int(meta_data["clustering"].get("k", 5))
+    km = KMeans(n_clusters=k, n_init=10, random_state=C.SEED).fit(sc.transform(Xc_tr))
+    clu_obj = {"scaler": sc, "model": km, "columns": C.CLU_COLS}
+    return clf_obj, reg_obj, clu_obj
+
+
 @st.cache_resource
 def load():
     m = ROOT / "models"
     with open(m / "meta.json", encoding="utf-8") as f:
         meta_data = json.load(f)
-    return (
-        _load_joblib(m / "classifier.joblib"),
-        _load_joblib(m / "regressor.joblib"),
-        _load_joblib(m / "clusterer.joblib"),
-        meta_data,
+    L_tmp = meta_data["lookups"]
+    crop0 = L_tmp["crops"][0]
+    d0 = L_tmp["crop_climate"][crop0]
+    sample = pd.DataFrame(
+        [
+            {
+                "log_Area": np.log1p(500.0),
+                **{c: float(d0[c]) for c in CLIMATE},
+                "Season": d0["Season"],
+                "Crop Name": crop0,
+                "District": L_tmp["districts"][0],
+            }
+        ]
     )
+    try:
+        clf_obj = _load_joblib(m / "classifier.joblib")
+        reg_obj = _load_joblib(m / "regressor.joblib")
+        clu_obj = _load_joblib(m / "clusterer.joblib")
+        # Smoke-test 1-row inference to ensure full cross-version compatibility
+        _ = clf_obj["pipeline"].predict(sample)
+        p0 = max(float(reg_obj.predict(sample)[0]), 0.0)
+        crow0 = pd.DataFrame(
+            [
+                {
+                    **{c: float(d0[c]) for c in CLIMATE},
+                    "log_Area": np.log1p(500.0),
+                    "log_Production": np.log1p(p0),
+                    "log_Yield": np.log1p(p0) - np.log1p(500.0),
+                }
+            ]
+        )[clu_obj["columns"]]
+        _ = clu_obj["model"].predict(clu_obj["scaler"].transform(crow0))
+    except Exception:
+        clf_obj, reg_obj, clu_obj = _fit_from_clean_data(meta_data)
+    return clf_obj, reg_obj, clu_obj, meta_data
 
 
 try:
     clf, reg, clu, meta = load()
 except Exception as e:
-    st.error(f"Models not found or failed to load ({e}). Run `python src/train_final.py` first.")
+    st.error(f"Models failed to initialize ({e}).")
     st.stop()
 
 L = meta["lookups"]
